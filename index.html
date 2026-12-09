@@ -1,62 +1,80 @@
+                                                                                                    
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi querido profesor</title>
+    <title>Enlace a la esquina de la UCA</title>
     <style>
-        body {
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
             background-color: #c8102e;
             color: #ffffff;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            margin: 0;
-            padding: 40px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Imagen / botón colocado en la esquina superior izquierda */
+        .esquina-uca {
+            position: fixed;
+            top: 16px;
+            left: 16px;
+            z-index: 1000;
+            text-decoration: none;
+            display: inline-block;
+            border: 2px solid #ffffff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .esquina-uca:hover {
+            transform: scale(1.04);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+        }
+
+        .esquina-uca svg {
+            display: block;
+            width: 190px;
+            height: 95px;
+        }
+
+        .contenido-centro {
+            height: 100%;
             display: flex;
+            flex-direction: column;
+            align-items: center;
             justify-content: center;
-        }
-        .container {
-            max-width: 720px;
-            width: 100%;
-        }
-        h1 {
-            font-size: 2.5rem;
-            margin-bottom: 20px;
-            border-bottom: 2px solid rgba(255, 255, 255, 0.4);
-            padding-bottom: 10px;
-        }
-        .meta {                                                                                                                                                                                                                                  
-            text-decoration: underline;
-        }
-        hr {
-            border: none;
-            border-top: 1px solid rgba(255, 255, 255, 0.4);
-            margin: 25px 0;
-        }
-        h2 {
-            font-size: 1.6rem;
-            margin-bottom: 15px;
-        }
-        p {
-            font-size: 1.1rem;
+            text-align: center;
+            padding: 20px;
         }
     </style>
 </head>
 <body>
-    <div class="container">
+
+    <!-- Al pulsar en esta imagen de la esquina se abre la web de la UCA -->
+    <a class="esquina-uca" href="https://www.uca.es" target="_blank" rel="noopener noreferrer" title="Ir a la web de la Universidad de Cádiz">
+        <svg viewBox="0 0 220 110" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Imagen esquina Universidad de Cádiz">
+            <!-- Fondo de la imagen -->
+            <rect x="0" y="0" width="220" height="110" fill="#8b001b" />
+            <!-- Detalle decorativo en la esquina -->
+            <polygon points="0,0 75,0 0,75" fill="#ffffff" opacity="0.15" />
+            <!-- Texto dentro de la imagen -->
+            <text x="110" y="48" text-anchor="middle" fill="#ffffff" font-size="24" font-weight="bold" font-family="Arial, sans-serif">UCA</text>
+            <text x="110" y="72" text-anchor="middle" fill="#ffffff" font-size="12" font-family="Arial, sans-serif">Universidad de Cádiz</text>
+            <text x="110" y="92" text-anchor="middle" fill="#ffd6de" font-size="10" font-family="Arial, sans-serif">Pulsa aquí para ir a uca.es</text>
+        </svg>
+    </a>
+
+    <div class="contenido-centro">
         <h1>Mi querido profesor</h1>
-        
-        <div class="meta">
-            <p><strong>Autora:</strong> Ainhoa Fernández</p>
-            <p><strong>Correo electrónico:</strong> <a href="mailto:Ainhoa.fernandezren@alum.uca.es">Ainhoa.fernandezren@alum.uca.es</a></p>
-            <p><strong>Fecha:</strong> 9 de diciembre de 2026</p>
-        </div>
-
-        <hr>
-
-        <h2>Descripción del proyecto</h2>
-        <p>Este repositorio recoge las prácticas, ejercicios y recursos desarrollados en el marco del <strong>aprendizaje de herramientas informáticas</strong> dentro del <strong>Máster en Dirección Turística de la Universidad de Cádiz (UCA)</strong>.</p>
-        <p>El objetivo principal es aplicar tecnologías digitales y plataformas colaborativas —como Git y GitHub— para optimizar la gestión, organización y difusión de proyectos en el sector turístico.</p>
+        <p>Haz clic en la imagen situada en la esquina superior izquierda para abrir la web de la UCA.</p>
     </div>
+
 </body>
-</html>                                                                                                                                   
+</html>
