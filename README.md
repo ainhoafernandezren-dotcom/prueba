@@ -1,5 +1,3 @@
-# prueba
-mi primer repositorio en GitHub 
 # Mi querido profesor
 
 **Autora:** Ainhoa Fernández  
